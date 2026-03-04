@@ -1,0 +1,23 @@
+body {
+  width: 320px;
+  font-family: Arial;
+  text-align: center;
+}
+
+button {
+  margin: 5px;
+  padding: 8px;
+}
+
+.active {
+  background-color: #4CAF50;
+  color: white;
+}
+
+#result {
+  margin-top: 10px;
+  max-height: 200px;
+  overflow-y: auto;
+  font-size: 12px;
+  text-align: left;
+}

@@ -1,0 +1,22 @@
+{
+    "manifest_version": 3,
+    "name": "Hybrid Voice LeetCode Coder",
+    "version": "1.0",
+    "description": "Strict logic translator + optional optimizer.",
+    "permissions": [
+        "activeTab",
+        "scripting",
+        "storage"
+    ],
+    "host_permissions": ["https://leetcode.com/*"],
+    "action": {
+    "default_popup": "popup.html"
+    },
+    "options_page": "options.html",
+    "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
